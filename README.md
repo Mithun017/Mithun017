@@ -1,8 +1,11 @@
+<p align="center">
+  <img src="./banner.svg" alt="Mithun M — living identity" width="100%"/>
+</p>
 
 <h1 align="center">Hi, I'm <strong>M Mithun</strong> 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&center=true&vCenter=true&width=950&lines=AI+%26+Data+Science+Undergraduate;Applied+AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+AI+Agents;Backend+Engineering+%7C+Intelligent+Systems;Building+Impactful+AI+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=950&lines=AI+%26+Data+Science+Undergraduate;Applied+AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+AI+Agents;Backend+Engineering+%7C+Intelligent+Systems;Building+Impactful+AI+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -224,6 +227,12 @@ Open_To:
 ## 🔥 Contribution Graph
 
 <p align="center">
+  <img src="./assets/contrib-heatmap.svg" alt="Mithun017 contribution heatmap" width="95%" />
+</p>
+
+<br>
+
+<p align="center">
   <img
     src="https://ghchart.rshah.org/0891b2/Mithun017"
     alt="Mithun017 GitHub Contribution Graph"
@@ -231,30 +240,29 @@ Open_To:
   />
 </p>
 
-<br>
+## Learning streak
 
 <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Mithun017&theme=github-compact&days=28&hide_border=true&area=false"
-    alt="Mithun017 GitHub Activity Graph"
-    width="95%"
-  />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mithun017&theme=neon" alt="mithun017 contribution activity" />
 </p>
-
 
 ---
 
 ## 📊 GitHub Stats
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=mithun017&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153537192%3Fu%3Dc1c86bdefc632eeb8686fb2540578a976756942b%26v%3D4" alt="mithun017 stats visual" />
+</p>
+
 > Cards are served by the actively-maintained fork of github-readme-stats. If they ever fail to load, it's usually a temporary rate limit — reloading the page after a minute normally fixes it.
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Mithun017&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mithun017&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Mithun017&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22d3ee&icon_color=0ea5e9&text_color=cbd5e1" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mithun017&layout=compact&hide_border=true&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Mithun017&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Mithun017&hide_border=true&background=0B1220&ring=22D3EE&fire=0EA5E9&currStreakNum=E2E8F0&currStreakLabel=22D3EE&sideNums=E2E8F0&sideLabels=94A3B8&dates=64748B" />
 </p>
 
 ---
@@ -274,5 +282,3 @@ Open_To:
 <p align="center">
   ⭐ Feel free to explore my repositories or reach out for collaborations and opportunities.
 </p>
-
-
