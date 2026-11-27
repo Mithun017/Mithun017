@@ -227,7 +227,7 @@ Open_To:
 ## 🔥 Contribution Graph
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=mithun017&theme=neon" alt="mithun017 contribution activity" />
+  <img src="./heatmap.svg" alt="Mithun017 contribution graph" width="100%" />
 </p>
 
 ---
@@ -235,7 +235,7 @@ Open_To:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=mithun017&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F153537192%3Fu%3Dc1c86bdefc632eeb8686fb2540578a976756942b%26v%3D4" alt="mithun017 stats visual" />
+  <img src="./stats.svg" alt="Mithun017 live GitHub stats" width="100%" />
 </p>
 
 > Cards are served by the actively-maintained fork of github-readme-stats. If they ever fail to load, it's usually a temporary rate limit — reloading the page after a minute normally fixes it.
