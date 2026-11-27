@@ -227,22 +227,6 @@ Open_To:
 ## 🔥 Contribution Graph
 
 <p align="center">
-  <img src="./assets/contrib-heatmap.svg" alt="Mithun017 contribution heatmap" width="95%" />
-</p>
-
-<br>
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/0891b2/Mithun017"
-    alt="Mithun017 GitHub Contribution Graph"
-    width="95%"
-  />
-</p>
-
-## Learning streak
-
-<p align="center">
   <img src="https://www.gitskins.com/api/section/heatmap?username=mithun017&theme=neon" alt="mithun017 contribution activity" />
 </p>
 
