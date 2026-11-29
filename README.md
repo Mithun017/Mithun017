@@ -42,6 +42,10 @@
   <img src="./about_me.svg" alt="About Mithun M" width="100%"/>
 </p>
 
+<p align="center">
+  <i>&ldquo;I am driven by the belief that artificial intelligence should not just be theoretical &mdash; it should be <b>accessible</b>, <b>resilient</b>, and <b>impactful</b>. My daily focus is translating complex research algorithms into real-world software that people and businesses can depend on.&rdquo;</i>
+</p>
+
 ---
 
 ## ⚡ Developer Snapshot
