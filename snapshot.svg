@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-label="Developer Snapshot">
+<defs>
+<linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0%" stop-color="#fde047"/>
+  <stop offset="50%" stop-color="#d4af37"/>
+  <stop offset="100%" stop-color="#b45309"/>
+</linearGradient>
+<linearGradient id="goldHdr" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0%" stop-color="#fbbf24"/>
+  <stop offset="100%" stop-color="#d4af37"/>
+</linearGradient>
+<radialGradient id="glowGold">
+  <stop offset="0%" stop-color="#fbbf24" stop-opacity=".22"/>
+  <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glowAmber">
+  <stop offset="0%" stop-color="#d4af37" stop-opacity=".20"/>
+  <stop offset="100%" stop-color="#d4af37" stop-opacity="0"/>
+</radialGradient>
+<pattern id="gridGold" width="24" height="24" patternUnits="userSpaceOnUse">
+  <path d="M24 0H0V24" fill="none" stroke="#1c1914" stroke-width="0.8"/>
+</pattern>
+<filter id="neonGold" x="-10%" y="-10%" width="130%" height="130%">
+  <feGaussianBlur stdDeviation="2.5" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<style>
+  text { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
+  .title { font-size: 11px; letter-spacing: 2.5px; font-weight: 700; fill: #fbbf24; }
+  .subtitle { font-size: 9px; letter-spacing: 1.5px; fill: #948b7d; }
+  .hdr-line { stroke: #362f1e; }
+</style>
+</defs>
+<rect width="1000" height="360" rx="16" fill="#060709"/><rect width="1000" height="360" rx="16" fill="url(#gridGold)" opacity=".7"/><circle cx="850" cy="180" r="200" fill="url(#glowGold)"><animateTransform attributeName="transform" type="translate" values="0 0;-30 20;0 0" dur="14s" repeatCount="indefinite"/></circle><circle cx="150" cy="120" r="160" fill="url(#glowAmber)"><animateTransform attributeName="transform" type="translate" values="0 0;20 -20;0 0" dur="12s" repeatCount="indefinite"/></circle><rect x=".5" y=".5" width="999" height="359" rx="16" fill="none" stroke="#362f1e" stroke-width="1.2"/><path d="M0 16 C0 7 7 0 16 0 L984 0 C993 0 1000 7 1000 16 L1000 40 L0 40 Z" fill="#0b0c10"/><line x1="0" y1="40" x2="1000" y2="40" stroke="#362f1e" stroke-width="1"/><circle cx="24" cy="20" r="5" fill="#ef4444"/><circle cx="42" cy="20" r="5" fill="#f59e0b"/><circle cx="60" cy="20" r="5" fill="#10b981"/><text x="84" y="24" font-size="11" fill="#948b7d" letter-spacing="1">mithun@core-ai: ~/profile/developer_snapshot.yaml</text><circle cx="880" cy="20" r="3.5" fill="#fbbf24"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle><text x="892" y="24" font-size="10" fill="#fbbf24" font-weight="700" letter-spacing="1.5">ONLINE</text><rect x="0" y="40" width="1000" height="2" fill="#fbbf24" opacity=".12"><animate attributeName="y" from="40" to="360" dur="6s" repeatCount="indefinite"/></rect><text x="34" y="76"><tspan fill="#fbbf24" font-weight="600">name:</tspan><tspan fill="#fdfbf7"> M Mithun</tspan></text><text x="34" y="104"><tspan fill="#fbbf24" font-weight="600">role:</tspan><tspan fill="#fde047"> Applied AI &amp; Machine Learning Engineer</tspan></text><text x="34" y="132"><tspan fill="#fbbf24" font-weight="600">college:</tspan><tspan fill="#fdfbf7"> Sri Eshwar College of Engineering</tspan></text><text x="34" y="160"><tspan fill="#fbbf24" font-weight="600">department:</tspan><tspan fill="#fdfbf7"> Artificial Intelligence and Data Science</tspan></text><text x="34" y="188"><tspan fill="#d4af37" font-weight="600">core_domains:</tspan><tspan fill=""></tspan></text><text x="34" y="216"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">Generative AI &amp; LLM Applications</tspan></text><text x="34" y="244"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">Agentic AI &amp; Tool Orchestration</tspan></text><text x="34" y="272"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">Deep Learning (CNN, LSTM, Transformers)</tspan></text><text x="34" y="300"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">FastAPI &amp; Backend Engineering</tspan></text><line x1="510" y1="58" x2="510" y2="340" stroke="#2a2416" stroke-dasharray="4 4" opacity=".8"/><text x="540" y="76"><tspan fill="#d4af37" font-weight="600">current_focus:</tspan><tspan fill=""></tspan></text><text x="540" y="104"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">End-to-End AI Systems (Data &#8594; Deployment)</tspan></text><text x="540" y="132"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">Model APIs &amp; Cloud-Connected Backends</tspan></text><text x="540" y="160"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">NLP &amp; Document Intelligence Pipelines</tspan></text><text x="540" y="188"><tspan fill="#948b7d" font-weight="600">  - </tspan><tspan fill="#fdfbf7">Automating Complex Enterprise Workflows</tspan></text><text x="540" y="216"><tspan fill="#fbbf24" font-weight="600">builder_mode:</tspan><tspan fill="#fde047"> ALWAYS_ON</tspan></text><text x="540" y="244"><tspan fill="#fbbf24" font-weight="600">status:</tspan><tspan fill="#f59e0b"> Open to AI/ML Roles &amp; High-Impact Work</tspan></text><rect x="540" y="258" width="8" height="15" fill="#fbbf24"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></svg>

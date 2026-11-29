@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=950&lines=AI+%26+Data+Science+Undergraduate;Applied+AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+AI+Agents;Backend+Engineering+%7C+Intelligent+Systems;Building+Impactful+AI+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=FBBF24&center=true&vCenter=true&width=950&lines=AI+%26+Data+Science+Undergraduate;Applied+AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+AI+Agents;Backend+Engineering+%7C+Intelligent+Systems;Building+Impactful+AI+Solutions" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,169 +16,71 @@
 
 <p align="center">
   <a href="mailto:mmithun1701@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mmithun1701%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-mmithun1701%40gmail.com-0b0c10?style=for-the-badge&logo=gmail&logoColor=FBBF24&labelColor=060709" />
   </a>
   <a href="https://www.linkedin.com/in/m-mithun-85787628b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-M%20Mithun-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-M%20Mithun-0b0c10?style=for-the-badge&logo=linkedin&logoColor=D4AF37&labelColor=060709" />
   </a>
   <a href="https://github.com/Mithun017" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Mithun017-111827?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Mithun017-0b0c10?style=for-the-badge&logo=github&logoColor=FBBF24&labelColor=060709" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech%20AI--DS-Sri%20Eshwar%20College-0f766e?style=flat-square&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Generative%20AI%20%7C%20ML%20Systems-0284c7?style=flat-square" />
-  <img src="https://img.shields.io/badge/Builder%20Mode-Always%20ON-0891b2?style=flat-square&logo=rocket&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=Mithun017&label=Profile%20Views&color=0891b2&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Mithun017?label=Followers&style=flat-square&color=0ea5e9" />
+  <img src="https://img.shields.io/badge/B.Tech%20AI--DS-Sri%20Eshwar%20College-1a1814?style=flat-square&logo=academia&logoColor=FBBF24&color=362f1e" />
+  <img src="https://img.shields.io/badge/Focus-Generative%20AI%20%7C%20ML%20Systems-1a1814?style=flat-square&color=362f1e" />
+  <img src="https://img.shields.io/badge/Builder%20Mode-Always%20ON-1a1814?style=flat-square&logo=rocket&logoColor=FBBF24&color=362f1e" />
+  <img src="https://komarev.com/ghpvc/?username=Mithun017&label=Profile%20Views&color=FBBF24&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/Mithun017?label=Followers&style=flat-square&color=D4AF37" />
 </p>
 
 ---
 
 ## 🧠 About Me
 
-I'm **M Mithun**, an **AI & Data Science undergraduate** at **Sri Eshwar College of Engineering**, passionate about building **intelligent, scalable, and production-ready systems**.
-
-I work at the intersection of **Machine Learning, Generative AI, and Backend Engineering**, focusing on turning models and data into **real-world deployable solutions**.
-
-- 🔭 Building end-to-end AI systems (**data → model → API → deployment**)
-- 🌱 Exploring **Generative AI, LLMs, AI agents, Cloud & DevOps**
-- 💬 Ask me about **ML, NLP, FastAPI, backend architecture**
-- ⚡ I enjoy building useful tools and automating workflows
+<p align="center">
+  <img src="./about_me.svg" alt="About Mithun M" width="100%"/>
+</p>
 
 ---
 
 ## ⚡ Developer Snapshot
 
-```yaml
-name: M Mithun
-role: Applied AI & ML Engineer
-college: Sri Eshwar College of Engineering
-department: Artificial Intelligence and Data Science
-
-core_domains:
-  - Machine Learning
-  - Deep Learning
-  - Generative AI
-  - LLM Applications
-  - AI Agents
-  - Backend Engineering
-
-current_focus:
-  - End-to-end AI systems
-  - Model deployment
-  - FastAPI backends
-  - Cloud and DevOps
-  - Intelligent automation
-
-builder_mode: Always ON
-```
-
----
-
-## 🌐 Connect With Me
-
 <p align="center">
-  <a href="mailto:mmithun1701@gmail.com"><img src="https://img.shields.io/badge/Gmail-mmithun1701%40gmail.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/m-mithun-85787628b/"><img src="https://img.shields.io/badge/LinkedIn-M%20Mithun-2563eb?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Mithun017"><img src="https://img.shields.io/badge/GitHub-Mithun017-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="./snapshot.svg" alt="Mithun M — Developer Snapshot" width="100%"/>
 </p>
 
 ---
 
 ## 🧰 Tech Stack
 
-### 🖥️ Programming Languages
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-</p>
-
-### 🤖 AI / ML / GenAI
-
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFCC4D?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
-
-* Machine Learning, Deep Learning (CNN, RNN, LSTM, Transformers)
-* Generative AI, Large Language Models (LLMs), Agentic AI
-* NLP, Embeddings, Recommender Systems
-* Time Series (ARIMA), Predictive Analytics
-* Digital Twin Modeling, Audio & Signal Analysis
-
-### ⚙️ Backend / Databases / Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
-
-### ☁️ Cloud & DevOps
-
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-0f172a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/API%20Integration-0369a1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Deployment-1d4ed8?style=for-the-badge" />
+<p align="center">
+  <img src="./techstack.svg" alt="Mithun M — Engineering Arsenal & Tech Stack" width="100%"/>
 </p>
 
 ---
 
 ## 🧩 Core Expertise
 
-| Domain | Current Level | What I Work On |
-|---|---:|---|
-| **Machine Learning** | Strong Foundation | Data preprocessing, model training, evaluation, and predictive analytics |
-| **Deep Learning** | Practical | CNN, RNN, LSTM, and Transformer-based workflows |
-| **Generative AI** | Growing | LLM applications, prompt workflows, assistants, and automation |
-| **Agentic AI** | Learning & Building | Tool calling, orchestration, workflow design, and AI agents |
-| **NLP** | Practical | Text processing, embeddings, semantic understanding, and document intelligence |
-| **Backend Engineering** | Practical | FastAPI services, integrations, APIs, and deployment workflows |
-| **Cloud & DevOps** | Exploring | Docker, AWS, CI/CD, and production-ready delivery |
+<p align="center">
+  <img src="./expertise.svg" alt="Mithun M — Core Domain Expertise & Systems" width="100%"/>
+</p>
 
 ---
 
 ## 🧪 Project & Research Interests
 
-### 🤖 Generative AI & LLM Applications
-- AI assistants
-- LLM-powered workflows
-- Agent-based automation
-- Backend-integrated AI systems
+<p align="center">
+  <img src="./projects_research.svg" alt="Mithun M — Project & Research Pillars" width="100%"/>
+</p>
 
-### 🧠 Machine Learning & Deep Learning Systems
-- Model building and evaluation
-- Predictive analytics
-- Neural network workflows
-- Real-world AI problem solving
+---
 
-### 📄 NLP & Document Intelligence
-- Text understanding
-- Embeddings and semantic search
-- Sentiment analysis
-- Intelligent information extraction
+## 🎯 Current Focus
 
-### ⚙️ Backend & Intelligent Systems
-- FastAPI services
-- Model APIs
-- Cloud-connected applications
-- Scalable AI deployment pipelines
+<p align="center">
+  <img src="./current_focus.svg" alt="Mithun M — Current Focus & Vision" width="100%"/>
+</p>
 
 ---
 
@@ -194,34 +96,6 @@ I actively maintain and experiment with projects across **AI, Machine Learning, 
 
 ---
 
-## 🎯 Current Focus
-
-```yaml
-Learning:
-  - Generative AI
-  - Large Language Models
-  - AI Agents
-  - LangChain
-  - Backend Engineering
-  - Cloud & DevOps
-
-Building:
-  - End-to-end AI systems
-  - ML model APIs
-  - NLP and document intelligence tools
-  - Backend-powered AI applications
-  - Automation workflows
-
-Open_To:
-  - AI/ML internships
-  - Generative AI projects
-  - Backend engineering roles
-  - Research collaborations
-  - Hackathons and open source
-```
-
----
-
 ## 🔥 Contribution Graph
 
 <p align="center">
@@ -233,21 +107,21 @@ Open_To:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Mithun017&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22d3ee&icon_color=0ea5e9&text_color=cbd5e1" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mithun017&layout=compact&hide_border=true&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=Mithun017&show_icons=true&hide_border=true&bg_color=060709&title_color=fbbf24&icon_color=d4af37&text_color=fdfbf7" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mithun017&layout=compact&hide_border=true&bg_color=060709&title_color=fbbf24&text_color=fdfbf7" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=Mithun017&hide_border=true&background=0B1220&ring=22D3EE&fire=0EA5E9&currStreakNum=E2E8F0&currStreakLabel=22D3EE&sideNums=E2E8F0&sideLabels=94A3B8&dates=64748B" />
+  <img height="170" src="https://streak-stats.demolab.com?user=Mithun017&hide_border=true&background=060709&ring=fbbf24&fire=d4af37&currStreakNum=fdfbf7&currStreakLabel=fbbf24&sideNums=fdfbf7&sideLabels=948b7d&dates=948b7d" />
 </p>
 
 ---
 
 ## 🧑‍💼 Leadership & Recognition
 
-- **Vice-President — IETE Student Forum**
-- **IIT PALS Campus Ambassador**
-- **IEEE Published Author**
+<p align="center">
+  <img src="./leadership.svg" alt="Mithun M — Leadership & Recognition" width="100%"/>
+</p>
 
 ---
 
