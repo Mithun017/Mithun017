@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./banner.svg" alt="Mithun M — living identity" width="100%"/>
+  <img src="./banner.svg" alt="Mithun M" width="100%"/>
 </p>
-
-<h1 align="center">Hi, I'm <strong>M Mithun</strong> 👋</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=950&lines=AI+%26+Data+Science+Undergraduate;Applied+AI+%26+Machine+Learning+Engineer;Generative+AI+%7C+LLMs+%7C+AI+Agents;Backend+Engineering+%7C+Intelligent+Systems;Building+Impactful+AI+Solutions" alt="Typing SVG" />
@@ -233,12 +231,6 @@ Open_To:
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img src="./stats.svg" alt="Mithun017 live GitHub stats" width="100%" />
-</p>
-
-> Cards are served by the actively-maintained fork of github-readme-stats. If they ever fail to load, it's usually a temporary rate limit — reloading the page after a minute normally fixes it.
 
 <p align="center">
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=Mithun017&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22d3ee&icon_color=0ea5e9&text_color=cbd5e1" />
