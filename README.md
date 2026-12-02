@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./banner.svg" alt="Mithun M" width="100%"/>
+  <a href="./ascii_portrait.html" title="Interactive Living ASCII Portrait">
+    <img src="./ascii_portrait.svg" alt="Mithun M" width="100%"/>
+  </a>
 </p>
 
 <p align="center">
